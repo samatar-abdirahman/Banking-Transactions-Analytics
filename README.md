@@ -73,13 +73,9 @@ The project includes analysis of:
 ```text
 Banking-Transactions-Analysis-Power-BI/
 │
-├── dashboard/
-│   └── Banking_Transactions_Dashboard.pbix
-│
-├── screenshots/
-│   └── dashboard.png
-│
-└── README.md
+├── README.md
+├── bank transaction visualization.pbix
+└── screenshoot.png
 ```
 
 ## Author
